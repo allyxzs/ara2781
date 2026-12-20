@@ -1,0 +1,21 @@
+# Local-first survey data — never commit camera/den locations or exports
+*.local.json
+*-export.json
+exports/
+field-notes/
+camera-traps/
+photos/
+*.gpx
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Node / tooling
+node_modules/
+npm-debug.log*
+.env
+.env.*
